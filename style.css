@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=DM+Serif+Display&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background-color: #fce8f0;
+    color: #333;
+}
+
+.container {
+    max-width: 700px;
+    margin: 60px auto;
+    padding: 40px;
+    background-color: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 4px 30px rgba(255, 182, 206, 0.25);
+}
+
+h1 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 2.2rem;
+    margin-bottom: 30px;
+    color: #d4678a;
+    letter-spacing: -0.5px;
+}
+
+label {
+    font-size: 0.85rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #a8c8e8;
+    display: block;
+    margin-bottom: 5px;
+    margin-top: 16px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1.5px solid #f2c4d8;
+    border-radius: 10px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.95rem;
+    background-color: #fff8fb;
+    transition: border 0.2s;
+    outline: none;
+}
+
+input:focus, textarea:focus {
+    border-color: #a8c8e8;
+    background-color: #f0f8ff;
+}
+
+textarea {
+    resize: none;
+    height: 80px;
+}
+
+button[type="submit"] {
+    margin-top: 22px;
+    padding: 12px 28px;
+    background: linear-gradient(135deg, #f4a0c0, #a8c8e8);
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: opacity 0.2s, transform 0.1s;
+}
+
+button[type="submit"]:hover {
+    opacity: 0.85;
+}
+
+button[type="submit"]:active {
+    transform: scale(0.97);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 36px;
+}
+
+td {
+    padding: 14px 10px;
+    border-bottom: 1px solid #fce4ef;
+    font-size: 0.93rem;
+    vertical-align: middle;
+}
+
+td:last-child, td:nth-last-child(2) {
+    width: 100px;
+    text-align: center;
+}
+
+tr:hover {
+    background-color: #fff8fb;
+}
+
+tr.complete td {
+    text-decoration: line-through;
+    color: #ccc;
+}
+
+td button {
+    padding: 6px 14px;
+    border: none;
+    border-radius: 50px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: transform 0.15s, opacity 0.2s;
+}
+
+td button:hover {
+    opacity: 0.8;
+    transform: scale(1.05);
+}
+
+td button:first-child {
+    background-color: #d8eeff;
+    color: #4a90c4;
+}
+
+td button:last-child {
+    background-color: #ffe0ee;
+    color: #d4678a;
+}
